@@ -305,6 +305,44 @@ export default {
     noTasks: 'No tasks yet. Add your first task above!'
   },
 
+  // Purchase Order Modal
+  purchaseOrder: {
+    createTitle: 'Create Purchase Order',
+    viewTitle: 'Purchase Order',
+    sku: 'SKU',
+    orderId: 'Order ID',
+    quantityNeeded: 'Quantity Needed',
+    quantityAvailable: 'Quantity Available',
+    shortage: 'Shortage',
+    daysDelayed: 'Days Delayed',
+    days: '{count} days',
+    units: '{count} units',
+    supplierName: 'Supplier Name',
+    quantity: 'Quantity',
+    unitCost: 'Unit Cost (USD)',
+    totalCost: 'Total Cost',
+    expectedDeliveryDate: 'Expected Delivery Date',
+    notes: 'Notes (optional)',
+    poNumber: 'PO Number',
+    status: 'Status',
+    createdDate: 'Created Date',
+    statusPending: 'Pending',
+    submit: 'Create Purchase Order',
+    saving: 'Saving...',
+    loading: 'Loading purchase order...',
+    notFound: 'No purchase order was found for this item.',
+    loadFailed: 'Failed to load the purchase order.',
+    createFailed: 'Failed to create the purchase order. Please try again.',
+    alreadyExists: 'A purchase order already exists for this item.',
+    itemNotFound: 'The backlog item no longer exists.',
+    errors: {
+      supplierRequired: 'Supplier name is required.',
+      quantityInvalid: 'Quantity must be a whole number of at least 1.',
+      unitCostInvalid: 'Unit cost must be greater than 0.',
+      dateRequired: 'Expected delivery date is required.'
+    }
+  },
+
   // Language
   language: {
     english: 'English',
